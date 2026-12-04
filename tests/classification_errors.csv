@@ -1,0 +1,10 @@
+filepath,true_label,pred_label,confidence,correct,prob_metal_can,prob_other,prob_paper_cardboard,prob_plastic_bottle
+data_images/test/metal_can/metal256.jpg,metal_can,other,0.89917,False,0.0971,0.89917,0.00238,0.00135
+data_images/test/other/glass141.jpg,other,metal_can,0.64404,False,0.64404,0.199,0.01824,0.13872
+data_images/test/metal_can/metal404.jpg,metal_can,other,0.60066,False,0.21421,0.60066,0.02667,0.15847
+data_images/test/plastic_bottle/plastic469.jpg,plastic_bottle,other,0.53369,False,0.0058,0.53369,0.00223,0.45828
+data_images/test/plastic_bottle/plastic173.jpg,plastic_bottle,other,0.49676,False,0.00667,0.49676,0.01726,0.47931
+data_images/test/plastic_bottle/plastic221.jpg,plastic_bottle,metal_can,0.47379,False,0.47379,0.05826,0.08007,0.38789
+data_images/test/metal_can/metal169.jpg,metal_can,other,0.46212,False,0.26561,0.46212,0.02989,0.24238
+data_images/test/other/glass110.jpg,other,metal_can,0.44337,False,0.44337,0.3021,0.01534,0.23919
+data_images/test/plastic_bottle/plastic332.jpg,plastic_bottle,other,0.42979,False,0.28144,0.42979,0.00901,0.27976
