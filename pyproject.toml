@@ -1,0 +1,35 @@
+[project]
+name = "greenai"
+version = "0.1.0"
+description = "GREEN AI - Recyclable material image classification and weight regression"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "ipykernel>=6.29.5",
+    "joblib>=1.4.2",
+    "jupyterlab>=4.3.0",
+    "matplotlib>=3.9.2",
+    "numpy>=2.1.0",
+    "pandas>=2.2.3",
+    "pillow>=11.0.0",
+    "scikit-learn>=1.5.2",
+    "seaborn>=0.13.2",
+    "torch>=2.5.0",
+    "torchvision>=0.20.0",
+]
+
+[dependency-groups]
+cloud = [
+    "modal>=1.0.0",
+]
+
+[tool.uv]
+default-groups = ["cloud"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
